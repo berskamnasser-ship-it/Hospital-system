@@ -1,0 +1,7 @@
+D001,Ahmed Hassan,Ahmed,pass1,doctor
+D002,Sara Mohamed,sara,sara12,doctor
+D003,Khaled Ali,user,pass5,doctor
+P001,Omar Samir,om,omar13,patient
+P002,Nour Ahmed,username1,pass1,patient
+P003,Youssef Khaled,username2,pass2,patient
+P004,Lina Hassan,username3,pass3,patient

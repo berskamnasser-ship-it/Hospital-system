@@ -1,0 +1,4 @@
+P001,Omar Samir,35,Male,01011112222,Hypertension,D001
+P002,Nour Ahmed,28,Female,01033334444,Migraine,D002
+P003,Youssef Khaled,50,Male,01055556666,Knee Pain,D003
+P004,Lina Hassan,22,Female,01077778888,Anemia,
