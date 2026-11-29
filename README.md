@@ -231,3 +231,9 @@ These were found while testing and are worth fixing:
 - Collections (`ArrayList`)
 - File I/O (`Scanner`, `FileWriter`)
 - ANSI escape codes for colored output
+
+## Team
+Built as a Team Project with: Basmalah, Jana Mohamed , jana Adel , Alaa
+
+## My Contrbution
+Berskam Nasser: Hospital-System class
